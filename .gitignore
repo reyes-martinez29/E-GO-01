@@ -1,0 +1,34 @@
+# ==========================================
+# E-Go01: Validador de Remesas a Escala
+# ==========================================
+
+# 1. Binarios compilados
+validator.exe
+*.test
+
+# 2. Datasets y resultados generados (Archivos pesados)
+*.csv
+remesas_latam_50M.csv
+anomalies_output.csv
+out_*.csv
+run*.csv
+sorted*.csv
+
+# 3. Artefactos de Profiling (Memoria/CPU)
+profiles/
+*.pprof
+
+# 4. Entornos de desarrollo y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 5. Archivos del Sistema Operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
